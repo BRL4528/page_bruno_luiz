@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Fluxo Chatbot - Campanha Meta</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Inter,sans-serif;
+}
+
+body{
+background:#f3f6fb;
+padding:40px;
+}
+
+h1{
+text-align:center;
+margin-bottom:50px;
+color:#1f2937;
+}
+
+.flow{
+display:flex;
+flex-direction:column;
+align-items:center;
+}
+
+.card{
+background:white;
+border-radius:14px;
+padding:18px 24px;
+box-shadow:0 8px 18px rgba(0,0,0,.08);
+width:420px;
+text-align:center;
+font-size:15px;
+margin:8px 0;
+border-left:6px solid #22c55e;
+}
+
+.arrow{
+font-size:30px;
+color:#94a3b8;
+margin:4px 0;
+}
+
+.split{
+display:flex;
+justify-content:center;
+gap:60px;
+align-items:flex-start;
+margin-top:30px;
+flex-wrap:wrap;
+}
+
+.column{
+width:500px;
+}
+
+.title-green{
+background:#16a34a;
+color:white;
+padding:12px;
+border-radius:12px;
+font-weight:bold;
+text-align:center;
+margin-bottom:15px;
+}
+
+.title-red{
+background:#dc2626;
+color:white;
+padding:12px;
+border-radius:12px;
+font-weight:bold;
+text-align:center;
+margin-bottom:15px;
+}
+
+.box{
+background:white;
+padding:18px;
+border-radius:12px;
+box-shadow:0 6px 16px rgba(0,0,0,.08);
+margin-bottom:18px;
+}
+
+.box h3{
+margin-bottom:10px;
+color:#111827;
+}
+
+ul{
+padding-left:18px;
+line-height:1.8;
+}
+
+.timeline{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:10px;
+margin-top:15px;
+}
+
+.time{
+background:#eff6ff;
+padding:12px;
+border-radius:10px;
+text-align:center;
+font-weight:600;
+border:1px solid #bfdbfe;
+}
+
+.footer{
+margin-top:25px;
+padding:15px;
+background:#dcfce7;
+border-radius:10px;
+font-weight:bold;
+text-align:center;
+color:#166534;
+}
+
+.stop{
+margin-top:20px;
+padding:15px;
+background:#fee2e2;
+border-radius:10px;
+text-align:center;
+font-weight:bold;
+color:#991b1b;
+}
+
+.info{
+background:#fef9c3;
+padding:14px;
+border-radius:10px;
+margin-top:15px;
+font-size:14px;
+}
+
+</style>
+
+</head>
+<body>
+
+<h1>Fluxo do Chatbot — Campanha Meta → WhatsApp</h1>
+
+<div class="flow">
+
+<div class="card">
+📢 Campanha Meta (Instagram / Facebook)
+</div>
+
+<div class="arrow">⬇</div>
+
+<div class="card">
+Cliente clica em <b>Saiba Mais</b>
+</div>
+
+<div class="arrow">⬇</div>
+
+<div class="card">
+WhatsApp abre com mensagem pronta:
+<br><br>
+<b>"Quero o vídeo das 7 frases..."</b>
+</div>
+
+<div class="arrow">⬇</div>
+
+<div class="card">
+🤖 Chatbot inicia atendimento
+</div>
+
+<div class="arrow">⬇</div>
+
+<div class="card">
+Pergunta o nome do cliente
+</div>
+
+<div class="arrow">⬇</div>
+
+<div class="card">
+Entrega o vídeo (≈30 minutos)
+</div>
+
+<div class="arrow">⬇</div>
+
+<div class="card">
+Abre janela de acompanhamento
+</div>
+
+<div class="arrow">⬇</div>
+
+<div class="card" style="border-left:6px solid orange">
+⚠️ Conversa muda para <b>Atendimento Humano</b><br><br>
+A IA <b>(Mari)</b> permanece desativada.
+</div>
+
+</div>
+
+<div class="split">
+
+<div class="column">
+
+<div class="title-green">
+CAMINHO A — Cliente volta para o WhatsApp
+</div>
+
+<div class="box">
+
+<h3>Lead Engajou</h3>
+
+<ul>
+
+<li>Chatbot cancela a esteira automática</li>
+
+<li>Pergunta:</li>
+
+<ul>
+<li>Nome da empresa</li>
+<li>Segmento</li>
+<li>Tamanho da equipe comercial</li>
+</ul>
+
+<li>Entrega o cupom</li>
+
+<li>Entrega o link de ativação</li>
+
+<li>Aciona <b>"Devolver para IA"</b></li>
+
+<li>Variável: <b>ai_active = true</b></li>
+
+</ul>
+
+</div>
+
+<div class="box">
+
+<h3>Pós-venda automático</h3>
+
+<div class="timeline">
+
+<div class="time">
++5 min<br>
+Tutorial de configuração
+</div>
+
+<div class="time">
++30 min<br>
+Vídeo avançado
+</div>
+
+</div>
+
+<div class="footer">
+A partir daqui a IA Mari assume totalmente o atendimento.
+</div>
+
+</div>
+
+</div>
+
+<div class="column">
+
+<div class="title-red">
+CAMINHO B — Cliente não responde
+</div>
+
+<div class="box">
+
+<h3>Esteira de Reativação</h3>
+
+<div class="timeline">
+
+<div class="time">+1 hora</div>
+<div class="time">+4 horas</div>
+
+<div class="time">+24 horas</div>
+<div class="time">+48 horas</div>
+
+<div class="time">+3 dias</div>
+<div class="time">+5 dias</div>
+
+<div class="time">+7 dias</div>
+<div class="time">+10 dias</div>
+
+<div class="time">+14 dias</div>
+<div class="time">+21 dias</div>
+
+</div>
+
+<div class="info">
+💡 Em qualquer um dos 10 contatos, caso o cliente responda ou clique em algum botão,
+ele é imediatamente direcionado para o <b>CAMINHO A</b>, onde é qualificado, recebe o cupom e a IA Mari assume o atendimento.
+</div>
+
+<div class="stop">
+Sem resposta após o 10º toque → Encerrar a esteira.
+</div>
+
+</div>
+
+</div>
+
+</div>
+
+</body>
+</html>
